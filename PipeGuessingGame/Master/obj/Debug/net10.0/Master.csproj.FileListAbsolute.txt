@@ -1,0 +1,14 @@
+/Users/sujansarkar/Desktop/PipeGuessingGame/Master/bin/Debug/net10.0/Master
+/Users/sujansarkar/Desktop/PipeGuessingGame/Master/bin/Debug/net10.0/Master.deps.json
+/Users/sujansarkar/Desktop/PipeGuessingGame/Master/bin/Debug/net10.0/Master.runtimeconfig.json
+/Users/sujansarkar/Desktop/PipeGuessingGame/Master/bin/Debug/net10.0/Master.dll
+/Users/sujansarkar/Desktop/PipeGuessingGame/Master/bin/Debug/net10.0/Master.pdb
+/Users/sujansarkar/Desktop/PipeGuessingGame/Master/obj/Debug/net10.0/Master.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sujansarkar/Desktop/PipeGuessingGame/Master/obj/Debug/net10.0/Master.AssemblyInfoInputs.cache
+/Users/sujansarkar/Desktop/PipeGuessingGame/Master/obj/Debug/net10.0/Master.AssemblyInfo.cs
+/Users/sujansarkar/Desktop/PipeGuessingGame/Master/obj/Debug/net10.0/Master.csproj.CoreCompileInputs.cache
+/Users/sujansarkar/Desktop/PipeGuessingGame/Master/obj/Debug/net10.0/Master.dll
+/Users/sujansarkar/Desktop/PipeGuessingGame/Master/obj/Debug/net10.0/refint/Master.dll
+/Users/sujansarkar/Desktop/PipeGuessingGame/Master/obj/Debug/net10.0/Master.pdb
+/Users/sujansarkar/Desktop/PipeGuessingGame/Master/obj/Debug/net10.0/Master.genruntimeconfig.cache
+/Users/sujansarkar/Desktop/PipeGuessingGame/Master/obj/Debug/net10.0/ref/Master.dll

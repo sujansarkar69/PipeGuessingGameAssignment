@@ -1,0 +1,14 @@
+/Users/sujansarkar/Desktop/PipeGuessingGame/Agent/bin/Debug/net10.0/Agent
+/Users/sujansarkar/Desktop/PipeGuessingGame/Agent/bin/Debug/net10.0/Agent.deps.json
+/Users/sujansarkar/Desktop/PipeGuessingGame/Agent/bin/Debug/net10.0/Agent.runtimeconfig.json
+/Users/sujansarkar/Desktop/PipeGuessingGame/Agent/bin/Debug/net10.0/Agent.dll
+/Users/sujansarkar/Desktop/PipeGuessingGame/Agent/bin/Debug/net10.0/Agent.pdb
+/Users/sujansarkar/Desktop/PipeGuessingGame/Agent/obj/Debug/net10.0/Agent.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sujansarkar/Desktop/PipeGuessingGame/Agent/obj/Debug/net10.0/Agent.AssemblyInfoInputs.cache
+/Users/sujansarkar/Desktop/PipeGuessingGame/Agent/obj/Debug/net10.0/Agent.AssemblyInfo.cs
+/Users/sujansarkar/Desktop/PipeGuessingGame/Agent/obj/Debug/net10.0/Agent.csproj.CoreCompileInputs.cache
+/Users/sujansarkar/Desktop/PipeGuessingGame/Agent/obj/Debug/net10.0/Agent.dll
+/Users/sujansarkar/Desktop/PipeGuessingGame/Agent/obj/Debug/net10.0/refint/Agent.dll
+/Users/sujansarkar/Desktop/PipeGuessingGame/Agent/obj/Debug/net10.0/Agent.pdb
+/Users/sujansarkar/Desktop/PipeGuessingGame/Agent/obj/Debug/net10.0/Agent.genruntimeconfig.cache
+/Users/sujansarkar/Desktop/PipeGuessingGame/Agent/obj/Debug/net10.0/ref/Agent.dll

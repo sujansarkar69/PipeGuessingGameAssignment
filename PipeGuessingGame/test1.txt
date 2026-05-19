@@ -1,0 +1,3 @@
+Agents: 2
+Winner: Agent 1
+Execution Time: 53 ms
